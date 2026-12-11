@@ -1,0 +1,13 @@
+App(
+    appid="rocket_info",
+    name="ROCKET INFO",
+    apptype=FlipperAppType.MENUEXTERNAL,
+    entry_point="rocket_info_app",
+    stack_size=2 * 1024,
+    requires=[
+        "gui",
+        "dialogs",
+        "power",
+    ],
+    order=51,
+)

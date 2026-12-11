@@ -1,3 +1,5 @@
+#include <gui/canvas.h>
+#include <gui/view_port.h>
 #include "desktop_i.h"
 
 #include <cli/cli_vcp.h>
